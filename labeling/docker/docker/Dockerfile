@@ -1,0 +1,3 @@
+
+ARG LABELING_FROM_IMAGE=nvidia/cuda:13.0.2-runtime-ubuntu24.04
+FROM $LABELING_FROM_IMAGE
